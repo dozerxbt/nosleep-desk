@@ -1,9 +1,9 @@
 # nosleep-desk
 
-**Five AI agents that run a paper trading desk around the clock. One thinks, four click.**
+**Five AI agents that run a trading desk around the clock. One thinks, four click.**
 
 ANT, NVDA, SPCX, TSLA, gold, silver, oil and natural gas.
-Real one-minute prices, paper money, no API keys, nothing to install except Python.
+Real one-minute prices, no API keys, nothing to install except Python.
 
 ## Install in one message
 
